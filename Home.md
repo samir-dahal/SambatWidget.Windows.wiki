@@ -11,4 +11,6 @@ This page will be updated every year, so please download the new events from thi
 - Replace the destination file with the new file you downloaded
 - ![image](https://github.com/user-attachments/assets/b9be4c64-4314-4282-8a29-c0fc7d17a42a)
 
+[timezones.json](https://github.com/user-attachments/files/20422385/timezones.json) (Added as attachment)
+
 
